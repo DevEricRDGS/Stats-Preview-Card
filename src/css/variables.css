@@ -1,0 +1,9 @@
+:root{
+    --primary-navy-950: hsl(233, 47%, 7%);
+    --primary-blue-950: hsl(244, 37%, 16%);
+    --primary-purple-500: hsl(277, 64%, 61%);
+
+    --neutral-main-heading: hsl(0, 0%, 100%);
+    --neutral-main-paragraph: hsla(0, 0%, 100%, 0.464);
+    --neutral-stats-headings: hsla(0, 0%, 100%, 0.6);
+}

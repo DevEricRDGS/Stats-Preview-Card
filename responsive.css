@@ -1,0 +1,75 @@
+@media(max-width: 840px){
+    .content .card{
+        height: 500px;
+        width: 90%;
+    }
+
+    .content .card .info h2{
+        font-size: 34px;
+    }
+
+    .content .card .info .stats{
+        width: 100%;
+    }
+}
+
+@media(max-width: 650px){
+    .content .card .info h2{
+        font-size: 24px;
+    }  
+
+    .content .card .info{
+        padding: 30px;
+    }
+
+    .content .card .info .stats h3{
+        font-size: 14px;
+    }
+    
+    .content .card .info .stats p{
+        font-size: 8px;
+    }
+}
+
+@media(max-width:500px){
+    .content .card{
+        height: 95%;
+        width: 350px;
+        flex-direction: column-reverse;
+    }
+
+    .content .card .info{
+        height: 70%;
+        width: 100%;
+        text-align: center;
+        padding: 40px;
+        justify-content: flex-start;
+    }
+
+    .content .card .info h2{
+        font-size: 30px;
+    }  
+
+    .content .card .info .info-text{
+        margin-bottom: 20px;
+    }
+
+    .content .card .img{
+        height: 30%;
+        width: 100%;
+        border-radius: 5px 5px 0 0;
+    }
+
+    .content .card .info .stats{
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    .content .card .info .stats h3{
+        font-size: 16px;
+    }
+    
+    .content .card .info .stats p{
+        font-size: 10px;
+    }
+}

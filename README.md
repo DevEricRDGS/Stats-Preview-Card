@@ -30,8 +30,8 @@ Users should be able to:
 
 ### Links
 
-- Solution URL: (https://www.frontendmentor.io/solutions/stats-preview-card-K027zi36r_)
 - Live Site URL: (https://devericrdgs.github.io/Stats-Preview-Card/)
+- Solution URL: (https://github.com/DevEricRDGS/Stats-Preview-Card/tree/main)
 
 ## My process
 
